@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /account
+Disallow: /api
+Disallow: /wp-admin
+Disallow: /staging
+Disallow: /.env
 
 Sitemap: https://grassvalleygenerators.com/sitemap.xml
