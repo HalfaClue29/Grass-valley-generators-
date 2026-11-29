@@ -21,6 +21,35 @@ This site is a lead service. It connects homeowners in western Nevada County, Ca
 - Yearly maintenance is required: oil, filters, plugs, a battery check, and a test run under load. Plan pricing is set by the servicing installer and is not listed on this site.
 - Brands commonly installed and serviced in this market: Generac, Kohler, and Cummins.
 
+## Questions and answers
+
+Q: How much does a whole-house standby generator cost in Grass Valley and Nevada County?
+A: The local average installed cost is $13,000 to $16,000, as published by the leading local Generac dealer in November 2026. The figure includes the generator, pad, automatic transfer switch, electrical work, fuel line, permits, and startup test. Size, fuel run length, panel condition, and placement move an individual quote within or beyond that range.
+
+Q: Which towns does this service cover?
+A: Grass Valley, Nevada City, Penn Valley, Lake Wildwood, and Alta Sierra, in western Nevada County, California. Generator service and maintenance requests are also accepted for the same area.
+
+Q: What happens in a home when the power goes out and a standby generator is installed?
+A: The automatic transfer switch senses the outage and the generator starts on its own within seconds, with nobody home and nothing to switch by hand. The house runs on generator power, covering the loads it was sized for, until utility power returns, then the switch moves the house back and the generator shuts down.
+
+Q: What does a standby generator keep running during an outage?
+A: A typical setup keeps the refrigerator and freezer cold, runs lights and outlets, keeps the heating system working, powers a well pump where the home has one, and keeps phones, internet equipment, and medical devices running. Whole-house systems also carry air conditioning, an electric range, and laundry equipment.
+
+Q: What size generator does a home need?
+A: Loads decide the size, not square footage, and most homes in this area land between 14 and 24 kW. Essential circuits coverage, such as the fridge, lights, heating, and a well pump, sits at the lower end. Whole-house coverage with air conditioning and an electric range takes the upper end, and a large well pump can push a home higher. The final size is confirmed by measuring loads at a free in-home estimate.
+
+Q: What fuel does a standby generator use in Nevada County?
+A: Most installs run on propane, because much of the county has no natural gas service. A home with an existing propane tank can tie the generator into it. If there is no tank, a tank set becomes part of the quote. At partial load a typical unit burns roughly two to three gallons of propane an hour, so a standard residential tank carries a home through a multi-day shutoff.
+
+Q: How long does installation take?
+A: The leading dealer serving the area publishes an install wait of 8 to 10 weeks from prepayment, and this site does not promise a shorter wait. The process is a free in-home estimate, then sizing and permits filed with Nevada County, then the install day, then startup and a simulated outage test. A permanent installation requires building and electrical permits and a final inspection.
+
+Q: How often does a standby generator need maintenance, and what does it include?
+A: Once a year. Annual service includes an oil and filter change, a new air filter, new spark plugs, a battery test, fuel system and enclosure checks, and a test run under load with the transfer switch exercised. The battery is the most common cause of a failure to start and typically lasts three to five years. A yearly service plan is available through the servicing installer; plan pricing is set by the installer and is not listed on this site.
+
+Q: How does the free estimate work?
+A: The homeowner fills in the form on the homepage and says what needs to stay on during an outage. This site is a lead service, not the installer, so the request is shared with a licensed local contractor. The contractor follows up to schedule a free in-home visit, checks the panel, loads, fuel, and placement, and provides a written quote with no obligation.
+
 ## How to request an estimate
 Use the form on the homepage: https://grassvalleygenerators.com/#book
 Submitted details are shared with the licensed installer who handles the request.
