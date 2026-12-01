@@ -10,6 +10,6 @@
  *        the email address itself in this file.
  */
 window.GVG_CONFIG = {
-  PHONE: '',
+  PHONE: '530-303-6454',
   WEB3FORMS_ACCESS_KEY: 'dd53050b-d778-4271-8ec7-dc5549ad50ce'
 };
