@@ -9,7 +9,12 @@ This site is a lead service. It connects homeowners in western Nevada County, Ca
 - Penn Valley: https://grassvalleygenerators.com/penn-valley/
 - Lake Wildwood: https://grassvalleygenerators.com/lake-wildwood/
 - Alta Sierra: https://grassvalleygenerators.com/alta-sierra/
+- Rough and Ready: https://grassvalleygenerators.com/rough-and-ready/
+- Chicago Park: https://grassvalleygenerators.com/chicago-park/
+- Cedar Ridge: https://grassvalleygenerators.com/cedar-ridge/
 - Generator service and maintenance: https://grassvalleygenerators.com/generator-service/
+- Generator cost guide: https://grassvalleygenerators.com/generator-cost/
+- Generator sizing guide: https://grassvalleygenerators.com/generator-sizing-guide/
 
 ## Key sourced facts
 - Average installed cost: $13,000 to $16,000, as published by the leading local Generac dealer (November 2026). Individual quotes vary by generator size, fuel run, electrical panel condition, and placement.
@@ -49,6 +54,18 @@ A: Once a year. Annual service includes an oil and filter change, a new air filt
 
 Q: How does the free estimate work?
 A: The homeowner fills in the form on the homepage and says what needs to stay on during an outage. This site is a lead service, not the installer, so the request is shared with a licensed local contractor. The contractor follows up to schedule a free in-home visit, checks the panel, loads, fuel, and placement, and provides a written quote with no obligation.
+
+Q: What is included in an installed generator price?
+A: A complete installed price includes the generator, the concrete or composite pad, the automatic transfer switch, the electrical work at the panel, the fuel line run, permit fees, and the startup test with a simulated outage. Quotes vary in scope, and a low quote is often a shorter list of work rather than a better price. See the cost guide: https://grassvalleygenerators.com/generator-cost/
+
+Q: Why do generator quotes vary so much for similar homes?
+A: The machine is only part of the bill. Generator size is the largest factor, then the fuel work (including whether a propane tank has to be set), then panel condition, then placement and trenching. Two homes with the same square footage can differ on all four. The local average installed cost is $13,000 to $16,000, as published by the leading local Generac dealer.
+
+Q: Does square footage decide generator size?
+A: No. Size is decided by what has to stay on during an outage and by the startup surges of the motors on that list, above all the well pump. Two houses of the same size can land a full size apart. Most homes in this area land between 14 and 24 kW, and the final size is confirmed by measuring loads at a free in-home estimate. See the sizing guide: https://grassvalleygenerators.com/generator-sizing-guide/
+
+Q: Will a 14 kW generator run air conditioning?
+A: Sometimes, with load management, depending on the size of the air conditioner and what else is running. A 14 kW unit is an essentials machine and can often carry one smaller air conditioner if the transfer switch pauses other big draws while the compressor starts. A home that wants air conditioning guaranteed alongside a well pump and an electric range usually lands in the 18 to 24 kW range.
 
 ## How to request an estimate
 Use the form on the homepage: https://grassvalleygenerators.com/#book
