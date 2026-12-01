@@ -5,6 +5,7 @@ This site is a lead service. It connects homeowners in western Nevada County, Ca
 
 ## Towns and pages
 - Grass Valley (homepage): https://grassvalleygenerators.com/
+- Nevada County: https://grassvalleygenerators.com/nevada-county/
 - Nevada City: https://grassvalleygenerators.com/nevada-city/
 - Penn Valley: https://grassvalleygenerators.com/penn-valley/
 - Lake Wildwood: https://grassvalleygenerators.com/lake-wildwood/
@@ -66,6 +67,12 @@ A: No. Size is decided by what has to stay on during an outage and by the startu
 
 Q: Will a 14 kW generator run air conditioning?
 A: Sometimes, with load management, depending on the size of the air conditioner and what else is running. A 14 kW unit is an essentials machine and can often carry one smaller air conditioner if the transfer switch pauses other big draws while the compressor starts. A home that wants air conditioning guaranteed alongside a well pump and an electric range usually lands in the 18 to 24 kW range.
+
+Q: Which parts of Nevada County does this service cover?
+A: The western foothill communities. Grass Valley, Nevada City, Penn Valley, Lake Wildwood, Alta Sierra, Rough and Ready, Chicago Park and Cedar Ridge. The site does not cover the Truckee side of the county, over the Sierra crest. See the county page: https://grassvalleygenerators.com/nevada-county/
+
+Q: How does the terrain in Nevada County change a generator install?
+A: Elevation, slope and tree cover change noticeably inside a few miles in the western county, and each changes the job. A sloped lot may need pad grading, a long driveway usually means a longer fuel run and more trenching, heavy timber means placement has to respect defensible space, and higher lots see colder starts and more snow load. That is why the free estimate happens at the property rather than over the phone.
 
 ## How to request an estimate
 Use the form on the homepage: https://grassvalleygenerators.com/#book
