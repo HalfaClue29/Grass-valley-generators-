@@ -32,10 +32,10 @@
   .src{font-size:.82rem;color:var(--ink2)}
   .src a{color:var(--ink2)}
 
-  header.site{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header.site{background:var(--header-bg);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
   .brand{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.45rem;text-transform:uppercase;letter-spacing:.02em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.55rem}
-  .brand .bolt{width:30px;height:30px;border-radius:8px;background:var(--gold);display:grid;place-items:center;flex:none}
+  .brand .brandlogo{height:46px;width:auto;flex:none}
   .nav nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto}
   .nav nav a{color:var(--ink2);text-decoration:none;padding:.55rem .7rem;font-weight:600;border-radius:8px}
   .nav nav a:hover{color:var(--ink);background:var(--surface2)}
