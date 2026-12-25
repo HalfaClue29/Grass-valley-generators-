@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="data:image/webp;base64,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">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Aurora's Slime Recipe Book</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  button, li { scroll-margin-bottom: 170px; }
+  :root{
+    --ink:#33224d; --muted:#6b5b84; --paper:#ffffff; --line:#eadff7;
+    --pink:#ff5d9e; --purple:#7c4dff; --teal:#00b8c4; --sun:#ffb020;
+    --shadow:0 18px 50px rgba(51,20,90,.28);
+  }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+    background:
+      radial-gradient(560px 380px at 8% -4%, rgba(255,93,158,.55), transparent 65%),
+      radial-gradient(620px 420px at 96% 6%, rgba(0,184,196,.5), transparent 65%),
+      radial-gradient(700px 520px at 50% 108%, rgba(255,176,32,.45), transparent 65%),
+      linear-gradient(160deg,#5b2ea6 0%, #7c3aed 45%, #b8329e 100%);
+    min-height:100dvh;
+    padding:14px 12px calc(148px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  }
+  @media (prefers-color-scheme: dark){
+    body{ background:
+      radial-gradient(560px 380px at 8% -4%, rgba(255,93,158,.35), transparent 65%),
+      radial-gradient(620px 420px at 96% 6%, rgba(0,184,196,.32), transparent 65%),
+      linear-gradient(160deg,#241040 0%, #341763 50%, #57184f 100%); }
+  }
+  .book{ max-width:800px; margin:0 auto; }
+  .page{
+    background:var(--paper); border-radius:26px; box-shadow:var(--shadow);
+    padding:26px 24px 30px; min-height:min(78dvh, 900px);
+    position:relative; overflow:hidden;
+  }
+  .page::before{
+    content:""; position:absolute; inset:0 auto 0 0; width:12px;
+    background:linear-gradient(90deg, rgba(51,20,90,.16), rgba(51,20,90,0));
+    pointer-events:none;
+  }
+  .page.turn-next{ animation:turnNext .32s ease both; }
+  .page.turn-prev{ animation:turnPrev .32s ease both; }
+  @keyframes turnNext{ from{ opacity:0; transform:translateX(34px) rotate(.4deg);} to{opacity:1; transform:none;} }
+  @keyframes turnPrev{ from{ opacity:0; transform:translateX(-34px) rotate(-.4deg);} to{opacity:1; transform:none;} }
+  @media (prefers-reduced-motion: reduce){
+    .page.turn-next,.page.turn-prev{ animation:none; }
+  }
+  h1,h2,h3{ font-family:"Baloo 2","Nunito",system-ui,sans-serif; line-height:1.08; margin:0; }
+  p{ font-size:1.13rem; line-height:1.55; font-weight:700; }
+  .kicker{
+    display:inline-block; font-weight:900; letter-spacing:.06em; text-transform:uppercase;
+    font-size:.82rem; color:#fff; background:var(--purple);
+    padding:6px 14px; border-radius:999px;
+  }
+  /* Cover */
+  .cover{ text-align:center; padding-top:34px; }
+  .cover h1{ font-size:clamp(2.6rem, 10vw, 4.4rem); font-weight:800; color:var(--purple); margin:14px 0 4px; }
+  .cover h1 .pink{ color:var(--pink); }
+  .cover .sub{ font-size:clamp(1.2rem,4.6vw,1.55rem); font-weight:900; color:var(--muted); margin:6px 0 4px; }
+  .cover .for{ font-family:"Baloo 2",sans-serif; font-size:1.5rem; font-weight:800; color:var(--pink); margin-top:10px; }
+  .cover-art{ max-width:520px; margin:8px auto 0; }
+  .cover-art svg{ width:100%; height:auto; display:block; }
+  .hint{ color:var(--muted); font-weight:800; font-size:1rem; }
+  /* Dedication */
+  .dedication{ text-align:center; padding-top:64px; }
+  .dedication h2{ font-size:clamp(2.2rem,8vw,3.4rem); color:var(--pink); }
+  .dedication .love{ font-family:"Baloo 2",sans-serif; font-size:clamp(1.5rem,6vw,2.1rem); font-weight:800; color:var(--purple); margin-top:14px; }
+  .dedication p{ max-width:520px; margin:22px auto 0; font-size:1.25rem; }
+  .heart-row{ display:flex; justify-content:center; gap:14px; margin-top:34px; }
+  .heart-row svg{ width:44px; height:44px; }
+  /* Section pages */
+  .page-head h2{ font-size:clamp(2rem,7.5vw,2.9rem); color:var(--purple); margin-top:12px; }
+  .page-head p{ color:var(--muted); margin:8px 0 0; }
+  .rule-list{ list-style:none; margin:22px 0 0; padding:0; display:grid; gap:12px; }
+  .rule-list li{
+    display:flex; gap:14px; align-items:flex-start; background:#faf5ff;
+    border:2px solid var(--line); border-radius:18px; padding:14px 16px;
+    font-size:1.14rem; font-weight:800; line-height:1.45;
+  }
+  .rule-list .dot{
+    flex:0 0 auto; width:34px; height:34px; border-radius:50%; color:#fff;
+    display:grid; place-items:center; font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.05rem;
+  }
+  .supply-grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:22px; }
+  .supply{
+    background:#faf5ff; border:2px solid var(--line); border-radius:18px; padding:14px 16px;
+  }
+  .supply b{ display:block; font-size:1.12rem; }
+  .supply span{ color:var(--muted); font-weight:700; font-size:.98rem; line-height:1.4; display:block; margin-top:2px; }
+  .adult-tag{
+    display:inline-block; margin-top:8px; background:#ffe3ef; color:#b3125f;
+    font-size:.8rem; font-weight:900; letter-spacing:.04em; text-transform:uppercase;
+    padding:3px 10px; border-radius:999px;
+  }
+  @media (max-width:560px){ .supply-grid{ grid-template-columns:1fr; } }
+  /* Contents */
+  .toc-chips{ display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 4px; }
+  .toc-chips button{
+    font:inherit; font-weight:900; font-size:1rem; cursor:pointer; min-height:44px;
+    border:2px solid var(--purple); color:var(--purple); background:#f3ecff;
+    border-radius:999px; padding:8px 18px;
+  }
+  .toc{ list-style:none; margin:16px 0 0; padding:0; display:grid; gap:9px; }
+  .toc button{
+    width:100%; display:flex; align-items:center; gap:14px; text-align:left;
+    font:inherit; cursor:pointer; min-height:56px; padding:9px 16px 9px 10px;
+    background:#fff; border:2px solid var(--line); border-radius:16px; color:var(--ink);
+  }
+  .toc button:active{ transform:scale(.99); }
+  .toc .num{
+    flex:0 0 auto; width:40px; height:40px; border-radius:50%; color:#fff;
+    display:grid; place-items:center; font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.1rem;
+  }
+  .toc .t-name{ font-weight:900; font-size:1.12rem; line-height:1.2; display:block; }
+  .toc .t-type{ color:var(--muted); font-weight:700; font-size:.95rem; display:block; }
+  /* Recipe pages */
+  .recipe-top{ display:flex; gap:18px; align-items:center; }
+  .recipe-art{ flex:0 0 168px; }
+  .recipe-art svg{ width:100%; height:auto; display:block; }
+  .recipe-title h2{ font-size:clamp(1.9rem,7vw,2.8rem); margin-top:10px; }
+  .recipe-title .type{ font-size:1.15rem; font-weight:900; color:var(--muted); margin:4px 0 0; }
+  @media (max-width:560px){
+    .recipe-top{ flex-direction:column; text-align:center; gap:2px; }
+    .recipe-art{ flex-basis:auto; width:190px; }
+  }
+  .cols{ display:grid; grid-template-columns:1fr 1.35fr; gap:18px; margin-top:20px; align-items:start; }
+  @media (max-width:640px){ .cols{ grid-template-columns:1fr; } }
+  .box{ border-radius:20px; padding:18px 18px 14px; border:2px solid var(--line); }
+  .box h3{ font-size:1.35rem; margin-bottom:10px; }
+  .box.ingredients{ background:#fff7e8; border-color:#ffe1a8; }
+  .box.ingredients h3{ color:#b56a00; }
+  .box.steps{ background:#f3ecff; border-color:#ddcffb; }
+  .box.steps h3{ color:var(--purple); }
+  .ing{ list-style:none; margin:0; padding:0; display:grid; gap:9px; }
+  .ing li{ display:flex; gap:10px; font-size:1.08rem; font-weight:800; line-height:1.4; }
+  .ing li::before{
+    content:""; flex:0 0 auto; width:11px; height:11px; border-radius:50%;
+    background:var(--sun); margin-top:7px;
+  }
+  .steps ol{ margin:0; padding:0; list-style:none; counter-reset:step; display:grid; gap:12px; }
+  .steps li{ display:flex; gap:12px; font-size:1.1rem; font-weight:700; line-height:1.45; counter-increment:step; }
+  .steps li::before{
+    content:counter(step); flex:0 0 auto; width:32px; height:32px; border-radius:50%;
+    background:var(--purple); color:#fff; display:grid; place-items:center;
+    font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.02rem; margin-top:1px;
+  }
+  .steps b{ font-weight:900; }
+  .tip-row{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:18px; }
+  @media (max-width:640px){ .tip-row{ grid-template-columns:1fr; } }
+  .tip{ border-radius:20px; padding:16px 18px; border:2px solid; }
+  .tip h3{ font-size:1.2rem; margin-bottom:6px; }
+  .tip p{ margin:0; font-size:1.05rem; }
+  .tip.store{ background:#e8fbf4; border-color:#a9ecd2; }
+  .tip.store h3{ color:#00795c; }
+  .tip.fix{ background:#ffeef5; border-color:#ffc4da; }
+  .tip.fix h3{ color:#b3125f; }
+  /* Fix-it */
+  .fix-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:22px; }
+  @media (max-width:600px){ .fix-grid{ grid-template-columns:1fr; } }
+  .fix-card{ border-radius:20px; padding:18px; border:2px solid var(--line); background:#faf5ff; }
+  .fix-card h3{ font-size:1.3rem; color:var(--purple); margin-bottom:6px; }
+  .fix-card p{ margin:0; font-size:1.06rem; }
+  .closing{ text-align:center; padding-top:56px; }
+  .closing h2{ font-size:clamp(2.1rem,8vw,3.2rem); color:var(--purple); }
+  .closing p{ max-width:520px; margin:18px auto 0; font-size:1.2rem; }
+  /* Aurora's own recipes */
+  .own-box{
+    background:#fff0f7; border:2px solid #ffc4da; border-radius:20px;
+    padding:16px; margin:18px 0 4px;
+  }
+  .own-box h3{ font-size:1.45rem; color:#b3125f; }
+  .own-box > p{ margin:4px 0 0; font-size:1.05rem; color:var(--muted); }
+  .own-box .toc{ margin-top:12px; }
+  .toc-subhead{ font-size:1.45rem; color:var(--purple); margin-top:22px; }
+  .add-btn{
+    display:block; width:100%; font:inherit; font-family:"Baloo 2",sans-serif;
+    font-weight:800; font-size:1.25rem; cursor:pointer; min-height:58px;
+    border:0; border-radius:999px; padding:12px 22px; margin-top:14px;
+    background:var(--pink); color:#fff; box-shadow:0 8px 20px rgba(255,93,158,.4);
+  }
+  .add-btn:active{ transform:scale(.99); }
+  .closing .add-btn{ max-width:440px; margin:28px auto 0; }
+  .own-title{ flex:1; min-width:0; }
+  .name-label{
+    display:block; font-weight:900; font-size:.95rem; letter-spacing:.04em;
+    text-transform:uppercase; color:var(--muted); margin-top:12px;
+  }
+  .name-input{
+    width:100%; font:inherit; font-family:"Baloo 2",sans-serif; font-weight:800;
+    font-size:clamp(1.9rem,7vw,2.8rem); line-height:1.15; color:var(--purple);
+    background:#faf5ff; border:2px dashed #c4a6ff; border-radius:16px;
+    padding:8px 14px; margin-top:6px;
+  }
+  .name-input::placeholder, .field::placeholder{ color:#a08bbd; opacity:1; }
+  .name-input:focus, .field:focus{
+    outline:3px solid rgba(124,77,255,.35); outline-offset:1px;
+  }
+  .save-note{ min-height:1.5em; margin:2px 0 0; color:#00795c; font-size:1rem; }
+  .field-label{ display:block; font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.35rem; margin-bottom:10px; }
+  .box.ingredients .field-label{ color:#b56a00; }
+  .box.steps .field-label{ color:var(--purple); }
+  .tip .field-label{ font-size:1.2rem; color:#00795c; margin-bottom:6px; }
+  .field{
+    width:100%; font:inherit; color:var(--ink); border-radius:14px;
+    padding:12px 14px; resize:vertical; overflow:hidden;
+    background:rgba(255,255,255,.8);
+  }
+  .box.ingredients .field{
+    font-size:1.12rem; font-weight:800; line-height:1.5; min-height:176px;
+    border:2px dashed #e8a33d;
+  }
+  .box.steps .field{
+    font-size:1.28rem; font-weight:700; line-height:1.55; min-height:228px;
+    border:2px dashed #9b7bff;
+  }
+  .tip .field{
+    font-size:1.12rem; font-weight:700; line-height:1.5; min-height:96px;
+    border:2px dashed #2fbf9b;
+  }
+  .own-actions{ display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; align-items:stretch; }
+  .own-actions .add-btn{ flex:1 1 240px; width:auto; margin-top:0; }
+  .remove-btn{
+    font:inherit; font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.1rem;
+    cursor:pointer; min-height:58px; border-radius:999px; padding:12px 22px;
+    background:#fff; color:#b3125f; border:2px solid #ffc4da;
+  }
+  .confirm-box{
+    margin-top:14px; background:#ffeef5; border:2px solid #ffc4da;
+    border-radius:20px; padding:16px 18px; scroll-margin-bottom:190px;
+  }
+  .confirm-box[hidden]{ display:none; }
+  .confirm-box p{ margin:0; font-size:1.15rem; }
+  .confirm-btns{ display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+  .confirm-btns button{
+    font:inherit; font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.05rem;
+    cursor:pointer; min-height:52px; border-radius:999px; padding:10px 16px;
+  }
+  .yes-remove{ background:#d81b60; color:#fff; border:0; }
+  .keep-btn{ background:#fff; color:var(--purple); border:2px solid var(--purple); }
+  @media (max-width:560px){
+    .own-title{ width:100%; }
+    .name-input{ text-align:center; }
+  }
+  /* Bottom bar */
+  .bar{
+    position:fixed; left:0; right:0; bottom:0; z-index:20;
+    padding:10px 12px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    background:linear-gradient(180deg, rgba(43,16,84,0), rgba(43,16,84,.55) 38%);
+  }
+  .bar-inner{ max-width:800px; margin:0 auto; }
+  .progress{ height:8px; border-radius:99px; background:rgba(255,255,255,.35); overflow:hidden; margin-bottom:10px; }
+  .progress i{ display:block; height:100%; width:0; border-radius:99px;
+    background:linear-gradient(90deg,var(--sun),var(--pink),var(--teal)); transition:width .3s ease; }
+  .bar-btns{ display:flex; gap:10px; align-items:stretch; }
+  .bar button{
+    font:inherit; font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.12rem;
+    border:0; cursor:pointer; border-radius:16px; min-height:54px; padding:10px 20px;
+  }
+  .btn-nav{ flex:1; background:#fff; color:var(--purple); box-shadow:0 6px 18px rgba(43,16,84,.35); }
+  .btn-nav.next{ background:var(--pink); color:#fff; }
+  .btn-nav:disabled{ opacity:.45; cursor:default; }
+  .btn-toc{ background:rgba(255,255,255,.22); color:#fff; border:2px solid rgba(255,255,255,.65) !important; }
+  .page-label{
+    text-align:center; color:#fff; font-weight:900; font-size:.95rem; margin-top:8px;
+    text-shadow:0 1px 6px rgba(43,16,84,.6);
+    padding:0 6px; overflow-wrap:break-word;
+  }
+  .bar-btns button{ min-width:0; }
+  @media (min-width:900px){
+    body{ padding-top:22px; } .page{ padding:32px 44px 36px; }
+    .cover{ padding-top:4px; } .cover-art{ max-width:420px; }
+    .dedication{ padding-top:30px; }
+  }
+</style>
+</head>
+<body>
+<main class="book">
+  <article class="page" id="page" aria-live="polite"></article>
+</main>
+
+<nav class="bar" aria-label="Book pages">
+  <div class="bar-inner">
+    <div class="progress" aria-hidden="true"><i id="progressFill"></i></div>
+    <div class="bar-btns">
+      <button type="button" class="btn-nav" id="backBtn">&#8592; Back</button>
+      <button type="button" class="btn-toc" id="tocBtn">Contents</button>
+      <button type="button" class="btn-nav next" id="nextBtn">Next &#8594;</button>
+    </div>
+    <div class="page-label" id="pageLabel"></div>
+  </div>
+</nav>
+
+<script>
+"use strict";
+
+/* ---------- Slime blob art (drawn in the page, one look per recipe) ---------- */
+function decoShapes(kind, seed){
+  var s = "", i, x, y;
+  var rnd = function(n){ seed = (seed * 9301 + 49297) % 233280; return (seed / 233280) * n; };
+  if (kind === "stars" || kind === "confetti" || kind === "sprinkles"){
+    var cols = ["#ffffff","#ffd93b","#ff5d9e","#00c2d1","#7c4dff","#3ddc84"];
+    for (i = 0; i < 16; i++){
+      x = 30 + rnd(240); y = 55 + rnd(95);
+      if (kind === "stars"){
+        s += '<path d="M0 -8 L2.4 -2.6 L8 -2.4 L3.8 1.4 L5 7 L0 3.8 L-5 7 L-3.8 1.4 L-8 -2.4 L-2.4 -2.6 Z" fill="' + cols[i % cols.length] + '" transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') rotate(' + rnd(70).toFixed(0) + ')"/>';
+      } else {
+        s += '<rect x="-7" y="-2.4" width="14" height="4.8" rx="2.4" fill="' + cols[i % cols.length] + '" transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') rotate(' + rnd(160).toFixed(0) + ')"/>';
+      }
+    }
+  } else if (kind === "hearts"){
+    for (i = 0; i < 9; i++){
+      x = 40 + rnd(220); y = 62 + rnd(82);
+      s += '<path d="M0 6 C -10 -4 -4 -13 0 -7 C 4 -13 10 -4 0 6 Z" fill="rgba(255,255,255,.85)" transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') scale(1.15)"/>';
+    }
+  } else if (kind === "bubbles" || kind === "snow"){
+    for (i = 0; i < 15; i++){
+      x = 32 + rnd(236); y = 56 + rnd(96);
+      var r = (kind === "snow" ? 2.5 + rnd(3.5) : 4 + rnd(8)).toFixed(1);
+      s += '<circle cx="' + x.toFixed(0) + '" cy="' + y.toFixed(0) + '" r="' + r + '" fill="rgba(255,255,255,' + (kind === "snow" ? ".95" : ".45") + ')" stroke="rgba(255,255,255,.8)" stroke-width="1.4"/>';
+    }
+  } else if (kind === "chips"){
+    for (i = 0; i < 13; i++){
+      x = 36 + rnd(228); y = 60 + rnd(88);
+      s += '<circle cx="' + x.toFixed(0) + '" cy="' + y.toFixed(0) + '" r="' + (4.5 + rnd(3)).toFixed(1) + '" fill="#4a2c17"/>';
+    }
+  } else if (kind === "cubes" || kind === "beads"){
+    var cc = ["#ff8fb8","#ffd93b","#6ee7c8","#8ecbff","#c4a6ff","#ffffff"];
+    for (i = 0; i < 14; i++){
+      x = 36 + rnd(228); y = 60 + rnd(88);
+      if (kind === "cubes"){
+        s += '<rect x="-8" y="-8" width="16" height="16" rx="4" fill="' + cc[i % cc.length] + '" opacity=".92" transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') rotate(' + rnd(50).toFixed(0) + ')"/>';
+      } else {
+        s += '<circle cx="' + x.toFixed(0) + '" cy="' + y.toFixed(0) + '" r="' + (5.5 + rnd(3.5)).toFixed(1) + '" fill="' + cc[i % cc.length] + '"/>';
+      }
+    }
+  } else if (kind === "straws"){
+    var sc = ["#ffffff","#ffd93b","#ff8fb8","#8ecbff"];
+    for (i = 0; i < 18; i++){
+      x = 36 + rnd(228); y = 60 + rnd(88);
+      s += '<rect x="-11" y="-3" width="22" height="6" rx="3" fill="' + sc[i % sc.length] + '" opacity=".95" transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') rotate(' + rnd(150).toFixed(0) + ')"/>';
+    }
+  }
+  return s;
+}
+
+function slimeArt(c1, c2, deco, seed, label){
+  var gid = "g" + seed;
+  return '<svg viewBox="0 0 300 210" role="img" aria-label="' + label + '">' +
+    '<defs><linearGradient id="' + gid + '" x1="0" y1="0" x2="0" y2="1">' +
+    '<stop offset="0" stop-color="' + c1 + '"/><stop offset="1" stop-color="' + c2 + '"/>' +
+    '</linearGradient></defs>' +
+    '<ellipse cx="150" cy="188" rx="112" ry="14" fill="rgba(51,20,90,.14)"/>' +
+    '<path d="M28 168 C14 118 52 96 74 76 C92 44 128 30 158 38 C196 30 232 56 240 90 C266 108 282 132 272 168 C262 186 214 178 196 186 C182 192 176 176 160 182 C142 188 136 174 118 180 C96 187 88 172 66 178 C46 183 34 182 28 168 Z" fill="url(#' + gid + ')"/>' +
+    '<ellipse cx="104" cy="76" rx="42" ry="17" fill="rgba(255,255,255,.5)" transform="rotate(-16 104 76)"/>' +
+    decoShapes(deco, seed * 7 + 13) +
+    '<circle cx="118" cy="118" r="8" fill="#33224d"/><circle cx="182" cy="118" r="8" fill="#33224d"/>' +
+    '<circle cx="121" cy="115" r="2.6" fill="#fff"/><circle cx="185" cy="115" r="2.6" fill="#fff"/>' +
+    '<path d="M132 138 Q150 152 168 138" fill="none" stroke="#33224d" stroke-width="5" stroke-linecap="round"/>' +
+    '<circle cx="94" cy="136" r="9" fill="rgba(255,93,158,.55)"/><circle cx="206" cy="136" r="9" fill="rgba(255,93,158,.55)"/>' +
+    '</svg>';
+}
+
+function heart(color){
+  return '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42 C6 28 4 16 11 9 C17 3 24 7 24 13 C24 7 31 3 37 9 C44 16 42 28 24 42 Z" fill="' + color + '"/></svg>';
+}
+
+/* ---------- The 30 recipes ---------- */
+/* Activator in every recipe is contact lens solution with boric acid plus
+   baking soda, or liquid starch. No borax powder anywhere in this book. */
+var RECIPES = [
+{ name:"Classic Squish", type:"Classic White Glue Slime", c1:"#ffffff", c2:"#d9e6ff", deco:"bubbles",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","2 or 3 drops of food coloring, any color you like"],
+  steps:["Pour the glue into a bowl.","Stir in the food coloring until the color looks even.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time, stirring after each spoon.","When it pulls away from the bowl, knead it with clean hands for 2 to 3 minutes."],
+  store:"Seal it in an airtight container. It stays stretchy for about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution 1/2 teaspoon at a time and you knead again. Too stiff? Knead in a pea-size blob of lotion." },
+
+{ name:"Crystal Clear", type:"Clear Glue Slime", c1:"#dff6ff", c2:"#9fdcff", deco:"bubbles",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 tablespoon warm water"],
+  steps:["Pour the clear glue and warm water into a bowl and stir slowly so you do not make lots of bubbles.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time, stirring gently.","Knead for 2 to 3 minutes. It will look cloudy at first.","Rest it in a sealed container for 2 to 3 days and it turns clear like glass."],
+  store:"Keep it sealed and do not play with it while it clears. It can last 2 to 3 weeks.",
+  fix:"Too sticky or runny? A grown-up adds a few drops of contact lens solution at a time. Clear slime gets stiff if you add too much, so go slow." },
+
+{ name:"Marshmallow Fluffy", type:"Fluffy Shaving Cream Slime", c1:"#ffd6ec", c2:"#ff9ecb", deco:"hearts",
+  ing:["1/2 cup white school glue","1 and 1/2 cups shaving foam, not gel","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","2 drops pink food coloring","1 teaspoon lotion"],
+  steps:["Pour the glue into a big bowl and stir in the pink coloring and lotion.","Add the shaving foam and fold it in gently, like frosting.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time, folding after each spoon.","Knead gently for 1 to 2 minutes. Do not squish all the air out."],
+  store:"Seal it right away. Fluffy slime is best for 2 to 3 days, then it slowly deflates.",
+  fix:"Too sticky or runny? A grown-up adds 1/2 teaspoon of contact lens solution at a time. Too stiff? Fold in a spoonful of shaving foam." },
+
+{ name:"Buttercream Butter", type:"Butter Slime with Soft Clay", c1:"#ffe9a8", c2:"#ffc94d", deco:"sprinkles",
+  ing:["1/2 cup white school glue","1/2 cup soft air-dry clay, like Model Magic","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 teaspoon lotion","2 drops yellow food coloring, if you want it more yellow"],
+  steps:["Make the glue slime first. Stir the coloring and lotion into the glue.","<b>Grown-up step.</b> Stir in the baking soda, then add the contact lens solution 1 teaspoon at a time.","Knead the slime for 2 minutes until it is not sticky.","Flatten the soft clay into a pancake and wrap it around the slime.","Knead and stretch until the clay disappears. It should spread like soft butter."],
+  store:"Seal it in an airtight container so the clay does not dry out. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds a few drops of contact lens solution. Too stiff? Knead in a little more soft clay or lotion." },
+
+{ name:"Dreamy Cloud", type:"Cloud Slime", c1:"#e6ddff", c2:"#b79cff", deco:"snow",
+  ing:["1/2 cup white school glue","2 tablespoons instant snow powder","1/4 cup warm water for the snow","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","2 drops purple or blue food coloring"],
+  steps:["<b>Grown-up step.</b> Stir the instant snow powder into the warm water and watch it grow. Let it sit 5 minutes.","Make the glue slime. Stir the coloring into the glue.","<b>Grown-up step.</b> Stir in the baking soda, then add the contact lens solution 1 teaspoon at a time.","Knead the slime, then knead in the fluffy snow a spoonful at a time.","Stretch it slow and watch it drizzle like a cloud."],
+  store:"Seal it tight. Cloud slime dries out fast, so it is best for 3 to 4 days.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Too dry? Knead in a spoonful of wet snow." },
+
+{ name:"Galaxy Sparkle", type:"Glitter Galaxy Slime", c1:"#4b2e83", c2:"#141433", deco:"stars",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","3 drops dark blue food coloring","2 drops purple food coloring","1 tablespoon fine silver glitter","1 teaspoon star glitter"],
+  steps:["Pour the clear glue into a bowl and stir in the blue and purple coloring.","Stir in both glitters. It should look like outer space.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time, stirring after each spoon.","Knead for 2 to 3 minutes, then hold it up to the light."],
+  store:"Seal it in a clear container so you can see the stars. It lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution 1/2 teaspoon at a time. Too stiff? Warm it in your hands and stretch slow." },
+
+{ name:"Rainbow Layers", type:"Rainbow Layer Slime", c1:"#ffb3c8", c2:"#8ecbff", deco:"sprinkles",
+  ing:["1/2 cup clear glue, split into 4 small bowls of 2 tablespoons each","1/2 teaspoon baking soda, split into 4 pinches","1 tablespoon contact lens solution with boric acid, split into 4 parts","Red, yellow, green, and blue food coloring, 1 drop each"],
+  steps:["Put 2 tablespoons of clear glue in each of 4 small bowls.","Stir a different color into each bowl.","<b>Grown-up step.</b> Stir a pinch of baking soda into each bowl.","<b>Grown-up step.</b> Add about 3/4 teaspoon of contact lens solution to each bowl, a little at a time.","Knead each color, then layer them in a clear jar one color at a time."],
+  store:"Keep the layers in a sealed clear jar. Play with it and the colors swirl together.",
+  fix:"One layer too sticky or runny? A grown-up adds 2 or 3 drops of contact lens solution to that bowl only and kneads again." },
+
+{ name:"Bubblegum Pop", type:"Pink Bubblegum Slime", c1:"#ffc2dd", c2:"#ff7fb3", deco:"hearts",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","3 drops pink food coloring","1 teaspoon lotion","1/2 cup shaving foam for extra puff"],
+  steps:["Stir the pink coloring and lotion into the glue.","Fold in the shaving foam until it looks like bubblegum frosting.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead gently for 1 to 2 minutes and try to blow a slime bubble."],
+  store:"Seal it right away. It stays puffy for 2 to 3 days.",
+  fix:"Too sticky or runny? A grown-up adds 1/2 teaspoon of contact lens solution at a time. Too stiff? Fold in a spoonful of shaving foam." },
+
+{ name:"Ocean Splash", type:"Ocean Blue Slime", c1:"#7fe3f0", c2:"#1b7fd4", deco:"bubbles",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","3 drops blue food coloring","1 drop green food coloring","1 tablespoon tiny foam balls or clear beads"],
+  steps:["Stir the blue and green coloring into the clear glue until it looks like sea water.","Stir in the foam balls or beads. They are your ocean bubbles.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead for 2 minutes and listen for little bubble pops."],
+  store:"Seal it in an airtight container. It lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Beads falling out? Knead longer and add 2 drops more." },
+
+{ name:"Mermaid Lagoon", type:"Mermaid Slime", c1:"#8ff0dd", c2:"#7c5cff", deco:"stars",
+  ing:["1/2 cup clear glue, split into 2 bowls of 1/4 cup each","1/2 teaspoon baking soda, split in half","1 tablespoon contact lens solution with boric acid, split in half","2 drops teal food coloring for one bowl","2 drops purple food coloring for the other bowl","1 teaspoon iridescent glitter","1 tablespoon shell or sequin confetti"],
+  steps:["Color one bowl teal and the other bowl purple.","Stir half the glitter and confetti into each bowl.","<b>Grown-up step.</b> Stir 1/4 teaspoon of baking soda into each bowl.","<b>Grown-up step.</b> Add about 1 and 1/2 teaspoons of contact lens solution to each bowl, a little at a time.","Knead each color, then twist the two colors together like a mermaid tail."],
+  store:"Seal it tight. The swirl slowly mixes, and it lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds a few drops of contact lens solution to the sticky color. Too stiff? Stretch it slow with warm hands." },
+
+{ name:"Unicorn Swirl", type:"Unicorn Slime", c1:"#ffd6f2", c2:"#b8c6ff", deco:"stars",
+  ing:["1/2 cup white school glue, split into 3 bowls","1/2 teaspoon baking soda, split into 3 pinches","1 tablespoon contact lens solution with boric acid, split into 3 parts","1 drop each of pink, purple, and blue food coloring","1 teaspoon fine glitter","1 teaspoon lotion, split into 3 parts"],
+  steps:["Split the glue into 3 bowls, about 2 and 1/2 tablespoons in each.","Color one pink, one purple, and one blue. Stir a little lotion and glitter into each.","<b>Grown-up step.</b> Stir a pinch of baking soda into each bowl.","<b>Grown-up step.</b> Add about 1 teaspoon of contact lens solution to each bowl, a little at a time.","Knead each color, then lay them side by side and twist once. Do not overmix."],
+  store:"Seal it in a clear container to show off the swirl. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds 2 or 3 drops of contact lens solution to that color. Colors all mixed? It still makes pretty lavender slime." },
+
+{ name:"Cotton Candy Carnival", type:"Cotton Candy Slime", c1:"#ffc7e3", c2:"#a8d8ff", deco:"hearts",
+  ing:["1/2 cup white school glue, split into 2 bowls of 1/4 cup each","1 cup shaving foam, split in half","1/2 teaspoon baking soda, split in half","1 tablespoon contact lens solution with boric acid, split in half","2 drops pink food coloring","2 drops blue food coloring"],
+  steps:["Color one bowl pink and the other blue.","Fold 1/2 cup of shaving foam into each bowl.","<b>Grown-up step.</b> Stir 1/4 teaspoon of baking soda into each bowl.","<b>Grown-up step.</b> Add about 1 and 1/2 teaspoons of contact lens solution to each bowl, a little at a time.","Knead each color gently, then press pink and blue together like cotton candy on a stick."],
+  store:"Seal it right away. It is puffiest for the first 2 days.",
+  fix:"Too sticky or runny? A grown-up adds 1/2 teaspoon of contact lens solution at a time. Too stiff? Fold in more shaving foam." },
+
+{ name:"Glow Bug Night", type:"Glow in the Dark Slime", c1:"#d8ffb0", c2:"#57cc4d", deco:"stars",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 to 2 teaspoons glow in the dark pigment powder","1 drop green food coloring, if you like"],
+  steps:["<b>Grown-up step.</b> Stir the glow pigment into the clear glue until there are no dry spots.","Stir in the green coloring if you are using it.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead for 2 minutes, charge it under a bright light for 5 minutes, then turn the lights off."],
+  store:"Seal it in a clear container near a window so it charges up. It lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Not glowing? Give it more time under bright light." },
+
+{ name:"Treasure Gold", type:"Metallic Gold Slime", c1:"#ffe27a", c2:"#d99a16", deco:"stars",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 teaspoon gold mica powder","1 teaspoon fine gold glitter"],
+  steps:["<b>Grown-up step.</b> Stir the gold mica powder into the clear glue until it shines.","Stir in the gold glitter.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead for 2 to 3 minutes. Stretch it thin to see the gold shimmer."],
+  store:"Seal it tight. It lasts about 2 weeks and looks great in a clear jar.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution 1/2 teaspoon at a time. Powder on your hands? Wash with soap and water." },
+
+{ name:"Pearl Shine", type:"Pearl Slime", c1:"#fdfaff", c2:"#d9c8ff", deco:"bubbles",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 teaspoon white pearl mica powder","1 drop pink or purple food coloring"],
+  steps:["<b>Grown-up step.</b> Stir the pearl mica powder into the clear glue.","Add 1 drop of coloring for a soft pearl tint.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead for 2 minutes, then swirl it in the light to see the pearl shine."],
+  store:"Seal it in an airtight container. It lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds a few drops of contact lens solution. Too stiff? Knead in a pea-size blob of lotion." },
+
+{ name:"Jelly Cube Crunch", type:"Jelly Cube Slime with Foam Cubes", c1:"#a8ecff", c2:"#4db8e8", deco:"cubes",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1/2 cup small foam cubes, called jelly cubes","2 drops blue food coloring"],
+  steps:["Stir the blue coloring into the clear glue.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time and knead the clear slime.","Flatten the slime and pour the foam cubes on top.","Fold and knead until the cubes are all inside. Squeeze for the crunch."],
+  store:"Seal it tight so the cubes stay soft. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Cubes popping out? Stretch less and squeeze more." },
+
+{ name:"Floam Pop", type:"Floam Slime with Foam Beads", c1:"#ffe3f1", c2:"#ff9ecb", deco:"beads",
+  ing:["1/2 cup clear glue","1/4 cup liquid starch","3/4 cup small foam beads","2 drops pink food coloring"],
+  steps:["Stir the pink coloring into the clear glue.","Stir in the foam beads until they are all coated.","<b>Grown-up step.</b> Pour in the liquid starch 1 tablespoon at a time, stirring after each spoon.","When it pulls together into a ball, knead it for 2 minutes.","Squeeze it and listen to the floam pops."],
+  store:"Seal it in an airtight container. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds liquid starch 1 teaspoon at a time. Beads falling out? Knead longer so they stick in." },
+
+{ name:"Bingsu Crunch", type:"Crunchy Bingsu Style Slime with Straw Pieces", c1:"#c8f7dc", c2:"#3ecf8e", deco:"straws",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1/3 cup bingsu beads or clean straw pieces cut by a grown-up, about 1/4 inch each","2 drops green or teal food coloring"],
+  steps:["<b>Grown-up step.</b> If you use straws, a grown-up cuts them into tiny pieces first.","Stir the coloring into the clear glue.","<b>Grown-up step.</b> Stir in the baking soda, then add the contact lens solution 1 teaspoon at a time.","Knead the clear slime, flatten it, and pour the straw pieces on top.","Fold and knead until every piece is inside. This one is extra crunchy."],
+  store:"Seal it tight. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Pieces poking out? Fold the slime over them and knead more." },
+
+{ name:"Snow Fizz Sizzle", type:"Snow Fizz Slime", c1:"#ffffff", c2:"#bfe3ff", deco:"snow",
+  ing:["1/2 cup clear glue","3 tablespoons instant snow powder, kept dry","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 drop blue food coloring"],
+  steps:["Stir the blue coloring into the clear glue.","<b>Grown-up step.</b> Stir in the baking soda, then add the contact lens solution 1 teaspoon at a time.","Knead the clear slime until it is smooth.","Sprinkle the dry instant snow on top a spoonful at a time.","Knead it in. It should feel fizzy and crunchy like fresh snow."],
+  store:"Seal it tight. Snow fizz is crunchiest for 3 to 4 days.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Too dry? Knead in a teaspoon of warm water." },
+
+{ name:"Blue Raspberry Icee", type:"Icee Slime", c1:"#bfe9ff", c2:"#5aa9ff", deco:"snow",
+  ing:["1/2 cup clear glue","1 tablespoon instant snow powder","2 tablespoons warm water for the snow","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","3 drops blue food coloring","1 drop red food coloring"],
+  steps:["<b>Grown-up step.</b> Stir the instant snow into the warm water and let it grow for 5 minutes.","Stir the blue and red coloring into the clear glue for a raspberry blue.","<b>Grown-up step.</b> Stir in the baking soda, then add the contact lens solution 1 teaspoon at a time.","Knead the slime, then knead in the wet snow a spoonful at a time.","It should feel cold, wet, and sizzly, like a frozen drink."],
+  store:"Seal it tight and keep it in a cool spot. It lasts 3 to 4 days.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Too wet? Knead in a pinch of dry instant snow." },
+
+{ name:"Thick and Glossy", type:"Thick and Glossy Slime", c1:"#ffd9b3", c2:"#ff9e5e", deco:"bubbles",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","2 teaspoons contact lens solution with boric acid, plus a little more if needed","1 tablespoon baby oil or lotion, added by a grown-up","2 drops orange food coloring"],
+  steps:["Stir the orange coloring into the glue.","<b>Grown-up step.</b> Stir in the baby oil or lotion until it looks shiny.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time. Use less than usual for a thick slime.","Knead for 3 minutes. It should stretch in thick, glossy ribbons."],
+  store:"Seal it in an airtight container. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution 1/2 teaspoon at a time. Too stiff? Knead in a few drops of baby oil." },
+
+{ name:"Super Stretchy", type:"Stretchy School Glue Slime", c1:"#c9f7c5", c2:"#57cc6a", deco:"bubbles",
+  ing:["1/2 cup white school glue","2 tablespoons warm water","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 teaspoon lotion","2 drops green food coloring"],
+  steps:["Stir the warm water, lotion, and green coloring into the glue.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time. Stop as soon as it comes together.","Knead for 2 minutes. A little sticky is okay for this one.","Stretch it slow and see how far it goes."],
+  store:"Seal it tight. It stays stretchy for about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution 1/2 teaspoon at a time, but too much ruins the stretch. Too stiff? Knead in warm water a few drops at a time." },
+
+{ name:"Magic Color Change", type:"Color Changing Slime with Thermochromic Pigment", c1:"#ffb3d9", c2:"#7c4dff", deco:"stars",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","1 teaspoon thermochromic pigment powder, the kind that changes with warm hands","1 drop pink food coloring"],
+  steps:["<b>Grown-up step.</b> Stir the color changing pigment into the clear glue.","Stir in the pink coloring.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead it, then hold it in warm hands and watch the color change. Cool water changes it back."],
+  store:"Seal it in a clear container. It lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Color not changing? Warm hands work best, and a grown-up can help with warm water." },
+
+{ name:"Strawberry Sweet", type:"Scented Strawberry Slime", c1:"#ffc2d1", c2:"#ff4d7e", deco:"hearts",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","3 drops pink or red food coloring","2 or 3 drops strawberry extract or fragrance oil, added by a grown-up"],
+  steps:["Stir the coloring into the glue until it looks like strawberry milk.","<b>Grown-up step.</b> Add the strawberry scent drops and stir.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead for 2 minutes. Smell it, but remember, slime is never for eating."],
+  store:"Seal it tight so the scent stays in. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution 1/2 teaspoon at a time. Scent too strong? Play with it outside and wash your hands after." },
+
+{ name:"Chocolate Fudge", type:"Chocolate Brown Slime", c1:"#a9744f", c2:"#5e3a1e", deco:"chips",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","4 drops brown food coloring, or red, yellow, and blue mixed","1 tablespoon soft air-dry clay, brown if you have it"],
+  steps:["Stir the brown coloring into the glue until it looks like chocolate milk.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead the slime, then knead in the soft clay.","It should look and spread like chocolate fudge. It is still not food."],
+  store:"Seal it in an airtight container. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Too light? Knead in 1 more drop of brown coloring." },
+
+{ name:"Mint Chip Scoop", type:"Mint Chip Slime", c1:"#c8f7e3", c2:"#4dd0a6", deco:"chips",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","2 drops green food coloring","1 tablespoon small black foam bits for the chips","1/2 cup shaving foam"],
+  steps:["Stir the green coloring into the glue.","Fold in the shaving foam so it looks like mint ice cream.","<b>Grown-up step.</b> Stir in the baking soda, then add the contact lens solution 1 teaspoon at a time.","Knead gently, then knead in the black foam bits.","Scoop it into a cup like ice cream. The chips are foam, so no tasting."],
+  store:"Seal it right away. It stays fluffy for 2 to 3 days.",
+  fix:"Too sticky or runny? A grown-up adds 1/2 teaspoon of contact lens solution at a time. Chips falling out? Knead longer to tuck them in." },
+
+{ name:"Sunset Swirl", type:"Sunset Swirl Slime", c1:"#ffd93b", c2:"#ff5d7e", deco:"stars",
+  ing:["1/2 cup clear glue, split into 3 bowls","1/2 teaspoon baking soda, split into 3 pinches","1 tablespoon contact lens solution with boric acid, split into 3 parts","1 drop each of pink, orange, and yellow food coloring","1 teaspoon fine gold glitter"],
+  steps:["Split the clear glue into 3 bowls, about 2 and 1/2 tablespoons in each.","Color one pink, one orange, and one yellow. Stir glitter into each.","<b>Grown-up step.</b> Stir a pinch of baking soda into each bowl.","<b>Grown-up step.</b> Add about 1 teaspoon of contact lens solution to each bowl, a little at a time.","Knead each color, lay them in a row, and twist once like a sunset sky."],
+  store:"Seal it in a clear jar to show the swirl. It lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds 2 or 3 drops of contact lens solution to that color. Swirl gone? It makes a pretty peach slime instead." },
+
+{ name:"Star Confetti Party", type:"Star Confetti Slime", c1:"#e3d4ff", c2:"#9b7bff", deco:"confetti",
+  ing:["1/2 cup clear glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","2 tablespoons star confetti","1 drop purple food coloring"],
+  steps:["Stir the purple coloring into the clear glue.","Stir in the star confetti.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead for 2 minutes and count the stars as you stretch."],
+  store:"Seal it in a clear container. It lasts about 2 weeks.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution a few drops at a time. Confetti poking out? Fold and knead it back in." },
+
+{ name:"Lavender Calm", type:"Lavender Calm Slime", c1:"#e6d9ff", c2:"#a685e2", deco:"hearts",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","2 drops purple food coloring","1 teaspoon lotion","1 or 2 drops lavender fragrance oil, added by a grown-up, if you like"],
+  steps:["Stir the purple coloring and lotion into the glue.","<b>Grown-up step.</b> Add the lavender scent drops if you are using them.","<b>Grown-up step.</b> Stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead slow for 2 minutes. This is a calm, quiet slime."],
+  store:"Seal it tight so the scent stays in. It lasts about 1 week.",
+  fix:"Too sticky or runny? A grown-up adds contact lens solution 1/2 teaspoon at a time. Too stiff? Knead in a pea-size blob of lotion." },
+
+{ name:"Birthday Cake Sprinkle", type:"Birthday Cake Sprinkle Slime", c1:"#fff3d6", c2:"#ffb3d9", deco:"sprinkles",
+  ing:["1/2 cup white school glue","1/2 teaspoon baking soda","1 tablespoon contact lens solution with boric acid","2 tablespoons foam sprinkles or sprinkle confetti","1/2 cup shaving foam","1 drop pink food coloring","1 or 2 drops vanilla extract, added by a grown-up, if you like"],
+  steps:["Stir the pink coloring into the glue so it looks like cake frosting.","Fold in the shaving foam.","<b>Grown-up step.</b> Add the vanilla drops if you are using them, then stir in the baking soda.","<b>Grown-up step.</b> Add the contact lens solution 1 teaspoon at a time.","Knead gently, then knead in the foam sprinkles. Happy birthday slime."],
+  store:"Seal it right away. It stays fluffy for 2 to 3 days.",
+  fix:"Too sticky or runny? A grown-up adds 1/2 teaspoon of contact lens solution at a time. Sprinkles falling out? Knead longer to tuck them in." }
+];
+
+var BADGE_COLORS = ["#ff5d9e","#7c4dff","#00a8b5","#ff8a3d","#3dbb5f","#e84393"];
+
+/* ---------- Front and back pages ---------- */
+function coverPage(){
+  return '<div class="cover">' +
+    '<span class="kicker">30 squishy recipes</span>' +
+    '<h1>Aurora&rsquo;s <span class="pink">Slime</span><br>Recipe Book</h1>' +
+    '<p class="sub">Big, easy recipes to make with a grown-up</p>' +
+    '<div class="cover-art">' + slimeArt("#ff9ecb", "#7c4dff", "stars", 99, "A happy pink and purple slime") + '</div>' +
+    '<p class="for">For Aurora</p>' +
+    '<p class="hint">Swipe or tap Next to flip the pages.<br>Tap Contents to jump to any recipe.</p>' +
+    '</div>';
+}
+
+function dedicationPage(){
+  return '<div class="dedication">' +
+    '<span class="kicker">A note for you</span>' +
+    '<h2>For Aurora</h2>' +
+    '<p class="love">with love from Dad</p>' +
+    '<p>This book is full of slimes to squish, stretch, swirl, and crunch. Pick a page, grab a grown-up, and make something wonderful. I love watching you create.</p>' +
+    '<div class="heart-row">' + heart("#ff5d9e") + heart("#7c4dff") + heart("#00b8c4") + heart("#ffb020") + heart("#ff5d9e") + '</div>' +
+    '<div class="cover-art" style="max-width:340px;margin-top:26px">' + slimeArt("#ffc2dd", "#ff7fb3", "hearts", 41, "A happy pink slime with hearts") + '</div>' +
+    '</div>';
+}
+
+/* ---------- Aurora's own added recipes (saved on this device) ---------- */
+var ADDED_KEY = "aurora-slime-added-recipes";
+function loadAdded(){
+  try {
+    var arr = JSON.parse(window.localStorage.getItem(ADDED_KEY) || "[]");
+    if (!Array.isArray(arr)) return [];
+    return arr.filter(function(r){ return r && typeof r === "object"; }).map(function(r, i){
+      return {
+        id: String(r.id || ("saved-" + i)),
+        name: String(r.name || ""),
+        ingredients: String(r.ingredients || ""),
+        directions: String(r.directions || ""),
+        storage: String(r.storage || "")
+      };
+    });
+  } catch (e) { return []; }
+}
+var addedRecipes = loadAdded();
+function saveAdded(){
+  try { window.localStorage.setItem(ADDED_KEY, JSON.stringify(addedRecipes)); } catch (e) {}
+}
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+function addButton(){
+  return '<button type="button" class="add-btn" data-add-recipe>+ Add a slime recipe</button>';
+}
+var OWN_ART = [
+  ["#ff9ecb", "#7c4dff", "stars"], ["#7fe3f0", "#1b7fd4", "bubbles"],
+  ["#ffe27a", "#ff8a3d", "sprinkles"], ["#a8f0c8", "#2fbf71", "hearts"],
+  ["#ffc2dd", "#ff5d9e", "confetti"], ["#c4a6ff", "#5b2ea6", "stars"]
+];
+function ownRecipePage(r, idx){
+  var art = OWN_ART[idx % OWN_ART.length];
+  return '<div class="recipe-top">' +
+      '<div class="recipe-art">' + slimeArt(art[0], art[1], art[2], 200 + idx, "Your slime") + '</div>' +
+      '<div class="recipe-title own-title">' +
+        '<span class="kicker" style="background:' + BADGE_COLORS[idx % BADGE_COLORS.length] + '">Aurora&rsquo;s own recipe</span>' +
+        '<label class="name-label" for="ownName">Recipe name</label>' +
+        '<input id="ownName" class="name-input" data-field="name" type="text" value="' + esc(r.name) + '" placeholder="Name your slime" autocomplete="off">' +
+        '<p class="type">Your very own slime. It saves as you type.</p>' +
+        '<p class="save-note" id="saveNote" aria-live="polite"></p>' +
+      '</div></div>' +
+    '<div class="cols">' +
+      '<section class="box ingredients"><label class="field-label" for="ownIngredients">You need, with portions</label>' +
+        '<textarea id="ownIngredients" class="field" data-field="ingredients" placeholder="1/2 cup glue&#10;1/2 teaspoon baking soda&#10;1 tablespoon contact lens solution&#10;2 drops of food coloring">' + esc(r.ingredients) + '</textarea></section>' +
+      '<section class="box steps"><label class="field-label" for="ownDirections">Make it, step by step</label>' +
+        '<textarea id="ownDirections" class="field" data-field="directions" placeholder="1. Pour the glue in a bowl.&#10;2. Stir in the color.&#10;3. A grown-up adds the activator a little at a time.&#10;4. Knead it until it is squishy.">' + esc(r.directions) + '</textarea></section>' +
+    '</div>' +
+    '<div class="tip-row"><section class="tip store" style="grid-column:1 / -1">' +
+      '<label class="field-label" for="ownStorage">Store it</label>' +
+      '<textarea id="ownStorage" class="field" data-field="storage" placeholder="Seal it in an airtight container so it stays squishy.">' + esc(r.storage) + '</textarea>' +
+    '</section></div>' +
+    '<div class="own-actions">' + addButton() +
+      '<button type="button" class="remove-btn" data-remove-recipe>Remove this recipe</button></div>' +
+    '<div class="confirm-box" id="confirmBox" hidden>' +
+      '<p id="confirmText">Remove this recipe for good?</p>' +
+      '<div class="confirm-btns">' +
+        '<button type="button" class="yes-remove" data-confirm-remove>Yes, remove it</button>' +
+        '<button type="button" class="keep-btn" data-cancel-remove>Keep it</button>' +
+      '</div></div>';
+}
+
+function tocPage(start, end, part, fixItIndex, addedStart){
+  var items = "";
+  for (var i = start; i < end; i++){
+    var r = RECIPES[i];
+    items += '<li><button type="button" data-goto="' + (6 + i) + '">' +
+      '<span class="num" style="background:' + BADGE_COLORS[i % BADGE_COLORS.length] + '">' + (i + 1) + '</span>' +
+      '<span><span class="t-name">' + r.name + '</span><span class="t-type">' + r.type + '</span></span>' +
+      '</button></li>';
+  }
+  if (part === 1){
+    var ownItems = addedRecipes.map(function(r, j){
+      return '<li><button type="button" data-goto="' + (addedStart + j) + '">' +
+        '<span class="num" style="background:' + BADGE_COLORS[j % BADGE_COLORS.length] + '">' + (31 + j) + '</span>' +
+        '<span><span class="t-name">' + esc(r.name || "Untitled slime recipe") + '</span>' +
+        '<span class="t-type">Aurora&rsquo;s own recipe</span></span></button></li>';
+    }).join("");
+    var ownBox = '<section class="own-box"><h3>Aurora&rsquo;s own recipes</h3>' +
+      (addedRecipes.length
+        ? '<p>Tap one to jump to it, or add a brand new slime.</p><ul class="toc">' + ownItems + '</ul>'
+        : '<p>Invent a slime of your own and write it in this book. You can add as many as you like.</p>') +
+      addButton() + '</section>';
+    return '<div class="page-head"><span class="kicker">Contents 1 of 2</span>' +
+      '<h2>Pick a slime</h2><p>Tap a recipe to jump right to it. Your own recipes come first, then recipes 1 to 15.</p></div>' +
+      '<div class="toc-chips">' +
+        '<button type="button" data-goto="4">Safety Rules</button>' +
+        '<button type="button" data-goto="5">Supplies</button>' +
+        '<button type="button" data-goto="' + fixItIndex + '">Fix-It Page</button></div>' +
+      ownBox +
+      '<h3 class="toc-subhead">Recipes 1 to 15</h3><ul class="toc">' + items + '</ul>';
+  }
+  return '<div class="page-head"><span class="kicker">Contents 2 of 2</span>' +
+    '<h2>Pick a slime</h2><p>Tap a recipe to jump right to it. Recipes 16 to 30 are on this page.</p></div>' +
+    '<ul class="toc">' + items + '</ul>' + addButton();
+}
+
+function safetyPage(){
+  var rules = [
+    ["Wash your hands", "Wash with soap and water before and after you play with slime."],
+    ["Make slime with a grown-up", "A grown-up stays nearby for every recipe in this book."],
+    ["Grown-ups add the activator", "Contact lens solution, liquid starch, pigment powders, and scent drops are grown-up jobs."],
+    ["Never eat slime", "Slime is for squishing, not tasting, even when it smells like strawberries or cake."],
+    ["Keep it away from hair and fabric", "Slime loves to stick to hair, clothes, carpet, and couches. Play on a tray or mat."],
+    ["Stop if your skin feels funny", "If your skin feels itchy, red, or sore, stop, wash your hands, and tell a grown-up."],
+    ["Cover cuts and keep it from little ones", "Cover any cut with a bandage first. Keep slime away from babies and pets."],
+    ["Store it sealed and labeled", "Put slime in an airtight container with its name on it. Throw it away if it gets dirty or smells bad."]
+  ];
+  var items = rules.map(function(r, i){
+    return '<li><span class="dot" style="background:' + BADGE_COLORS[i % BADGE_COLORS.length] + '">' + (i + 1) + '</span>' +
+      '<span><b>' + r[0] + '.</b> ' + r[1] + '</span></li>';
+  }).join("");
+  return '<div class="page-head"><span class="kicker">Read this first</span>' +
+    '<h2>Safety rules</h2><p>Every recipe in this book uses glue slime with contact lens solution and baking soda, or liquid starch. There are no borax powder recipes in this book.</p></div>' +
+    '<ul class="rule-list">' + items + '</ul>';
+}
+
+function suppliesPage(){
+  var items = [
+    ["White school glue", "The base for most recipes. One bottle makes several batches.", false],
+    ["Clear glue", "For see-through, glitter, and crunchy slimes.", false],
+    ["Baking soda", "1/2 teaspoon in almost every recipe.", false],
+    ["Contact lens solution", "It must say boric acid or sodium borate on the label. This is the activator.", true],
+    ["Liquid starch", "Used in the Floam recipe instead of contact lens solution.", true],
+    ["Food coloring", "A few drops go a long way. It can stain, so play on a mat.", false],
+    ["Bowls and spoons", "One big bowl, plus small bowls for swirl recipes.", false],
+    ["Measuring cups and spoons", "1/2 cup, 1/4 cup, tablespoon, and teaspoon sizes.", false],
+    ["Glitter and confetti", "Fine glitter, star confetti, sequins, and foam sprinkles.", false],
+    ["Shaving foam", "Foam, not gel. It makes slime fluffy.", false],
+    ["Soft air-dry clay", "Like Model Magic. It makes butter and fudge slime.", false],
+    ["Instant snow powder", "For cloud, snow fizz, and icee slime.", true],
+    ["Foam beads and cubes", "For floam and jelly cube crunch.", false],
+    ["Pigment powders", "Glow, gold, pearl, and color changing powders.", true],
+    ["Scent drops", "Strawberry, lavender, or vanilla. A drop or two is plenty.", true],
+    ["Airtight containers", "One for each slime, plus labels and a marker.", false],
+    ["Tray or play mat", "Keeps slime off the table, carpet, and couch.", false],
+    ["Paper towels", "For drips, sticky fingers, and quick cleanups.", false]
+  ];
+  var cards = items.map(function(s){
+    return '<div class="supply"><b>' + s[0] + '</b><span>' + s[1] + '</span>' +
+      (s[2] ? '<span class="adult-tag">Grown-up handles this</span>' : '') + '</div>';
+  }).join("");
+  return '<div class="page-head"><span class="kicker">Before you start</span>' +
+    '<h2>Supplies</h2><p>You do not need everything at once. Most recipes only need glue, baking soda, contact lens solution, and a bowl.</p></div>' +
+    '<div class="supply-grid">' + cards + '</div>';
+}
+
+function recipePage(r, i){
+  var ing = r.ing.map(function(x){ return '<li>' + x + '</li>'; }).join("");
+  var steps = r.steps.map(function(x){ return '<li><span>' + x + '</span></li>'; }).join("");
+  return '<div class="recipe-top">' +
+      '<div class="recipe-art">' + slimeArt(r.c1, r.c2, r.deco, i + 3, r.name + " slime") + '</div>' +
+      '<div class="recipe-title">' +
+        '<span class="kicker" style="background:' + BADGE_COLORS[i % BADGE_COLORS.length] + '">Recipe ' + (i + 1) + ' of 30</span>' +
+        '<h2>' + r.name + '</h2><p class="type">' + r.type + '</p>' +
+      '</div></div>' +
+    '<div class="cols">' +
+      '<section class="box ingredients"><h3>You need</h3><ul class="ing">' + ing + '</ul></section>' +
+      '<section class="box steps"><h3>Make it</h3><ol>' + steps + '</ol></section>' +
+    '</div>' +
+    '<div class="tip-row">' +
+      '<section class="tip store"><h3>Store it</h3><p>' + r.store + '</p></section>' +
+      '<section class="tip fix"><h3>Quick fix</h3><p>' + r.fix + '</p></section>' +
+    '</div>';
+}
+
+function fixItPage(){
+  var cards = [
+    ["Too sticky", "A grown-up adds contact lens solution 1/2 teaspoon at a time, or liquid starch 1 teaspoon at a time for floam. Knead for a full minute between additions."],
+    ["Too runny", "Let it sit for 5 minutes first, then a grown-up adds activator a few drops at a time. Runny slime usually just needs a tiny bit more."],
+    ["Too stiff or rubbery", "Warm it in your hands and stretch it slow. Knead in a pea-size blob of lotion or a few drops of warm water."],
+    ["Bubbles everywhere", "Seal it in its container and let it rest. Clear slime needs 2 to 3 days of rest to turn glassy and clear."],
+    ["Color on your hands", "Wash with soap and warm water. A grown-up can help with a little lotion first if the color is stubborn."],
+    ["Slime on clothes or hair", "Tell a grown-up right away. Warm water helps, and a grown-up may use white vinegar on fabric. Do not pull it through hair."],
+    ["It dried out", "Knead in warm water a few drops at a time. Fluffy and cloud slime dry out fastest, so always seal the lid tight."],
+    ["Time to toss it", "Throw slime away if it smells bad, grows spots, or gets full of dirt and hair. Then pick a new recipe and make a fresh batch."]
+  ];
+  var grid = cards.map(function(c){
+    return '<div class="fix-card"><h3>' + c[0] + '</h3><p>' + c[1] + '</p></div>';
+  }).join("");
+  return '<div class="page-head"><span class="kicker">Slime doctor</span>' +
+    '<h2>Fix-it page</h2><p>Almost every slime can be saved. Go slow, add a tiny bit at a time, and let a grown-up handle the activator.</p></div>' +
+    '<div class="fix-grid">' + grid + '</div>';
+}
+
+function closingPage(){
+  return '<div class="closing">' +
+    '<span class="kicker">The end, for now</span>' +
+    '<h2>Great sliming, Aurora</h2>' +
+    '<div class="cover-art">' + slimeArt("#a8ecff", "#ff9ecb", "confetti", 55, "A happy blue and pink slime") + '</div>' +
+    '<p>You have 30 slimes to try. Make your favorites again, mix two recipes together, and invent a brand new slime of your own.</p>' +
+    '<p class="love" style="font-family:\'Baloo 2\',sans-serif;font-size:1.5rem;font-weight:800;color:var(--pink)">Love, Dad</p>' +
+    addButton() +
+    '</div>';
+}
+
+/* ---------- Book assembly and page turning ---------- */
+/* Added recipes sit after recipe 30, before the fix-it page, so Contents
+   jumps and page numbers always match the current set of pages. */
+var ADDED_START = 36;
+var PAGES = [];
+function buildPages(){
+  var pages = [];
+  var fixItIndex = ADDED_START + addedRecipes.length;
+  pages.push({ label:"Cover", html:coverPage() });
+  pages.push({ label:"Dedication", html:dedicationPage() });
+  pages.push({ label:"Contents, your recipes and recipes 1 to 15", html:tocPage(0, 15, 1, fixItIndex, ADDED_START) });
+  pages.push({ label:"Contents, recipes 16 to 30", html:tocPage(15, 30, 2, fixItIndex, ADDED_START) });
+  pages.push({ label:"Safety rules", html:safetyPage() });
+  pages.push({ label:"Supplies", html:suppliesPage() });
+  RECIPES.forEach(function(r, i){
+    pages.push({ label:"Recipe " + (i + 1) + " of 30, " + r.name, html:recipePage(r, i) });
+  });
+  addedRecipes.forEach(function(r, j){
+    pages.push({
+      label:"Aurora's own recipe, " + (r.name || "Untitled slime recipe"),
+      html:ownRecipePage(r, j), kind:"own", id:r.id
+    });
+  });
+  pages.push({ label:"Fix-it page", html:fixItPage() });
+  pages.push({ label:"The end", html:closingPage() });
+  return pages;
+}
+PAGES = buildPages();
+
+var pageEl = document.getElementById("page");
+var backBtn = document.getElementById("backBtn");
+var nextBtn = document.getElementById("nextBtn");
+var tocBtn = document.getElementById("tocBtn");
+var pageLabel = document.getElementById("pageLabel");
+var progressFill = document.getElementById("progressFill");
+
+var current = 0;
+try {
+  var saved = parseInt(window.localStorage.getItem("aurora-slime-page"), 10);
+  if (!isNaN(saved) && saved >= 0 && saved < PAGES.length) current = saved;
+} catch (e) { /* page memory is a bonus, the book works without it */ }
+
+var pendingFocusName = false;
+function autoGrow(el){
+  el.style.height = "auto";
+  el.style.height = (el.scrollHeight + 4) + "px";
+}
+function addRecipe(){
+  addedRecipes.push({
+    id:"r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+    name:"", ingredients:"", directions:"", storage:""
+  });
+  saveAdded();
+  pendingFocusName = true;
+  show(ADDED_START + addedRecipes.length - 1, 1);
+}
+function currentOwnRecipe(){
+  var page = PAGES[current];
+  if (!page || page.kind !== "own") return null;
+  for (var i = 0; i < addedRecipes.length; i++){
+    if (addedRecipes[i].id === page.id) return addedRecipes[i];
+  }
+  return null;
+}
+
+function show(index, direction){
+  PAGES = buildPages();
+  current = Math.max(0, Math.min(PAGES.length - 1, index));
+  pageEl.innerHTML = PAGES[current].html;
+  var areas = pageEl.querySelectorAll("textarea.field");
+  for (var i = 0; i < areas.length; i++) autoGrow(areas[i]);
+  if (pendingFocusName){
+    pendingFocusName = false;
+    var nameInput = document.getElementById("ownName");
+    if (nameInput){ try { nameInput.focus({ preventScroll:true }); } catch (e) { nameInput.focus(); } }
+  }
+  pageEl.classList.remove("turn-next", "turn-prev");
+  void pageEl.offsetWidth;
+  if (direction) pageEl.classList.add(direction > 0 ? "turn-next" : "turn-prev");
+  backBtn.disabled = current === 0;
+  nextBtn.disabled = current === PAGES.length - 1;
+  nextBtn.innerHTML = current === PAGES.length - 1 ? "The End" : "Next &#8594;";
+  pageLabel.textContent = PAGES[current].label + "  ·  Page " + (current + 1) + " of " + PAGES.length;
+  progressFill.style.width = ((current + 1) / PAGES.length * 100) + "%";
+  try { window.localStorage.setItem("aurora-slime-page", String(current)); } catch (e) {}
+  window.scrollTo(0, 0);
+}
+
+backBtn.addEventListener("click", function(){ show(current - 1, -1); });
+nextBtn.addEventListener("click", function(){ show(current + 1, 1); });
+tocBtn.addEventListener("click", function(){ show(2, current > 2 ? -1 : 1); });
+
+pageEl.addEventListener("click", function(ev){
+  if (!ev.target.closest) return;
+  if (ev.target.closest("[data-add-recipe]")){ addRecipe(); return; }
+  if (ev.target.closest("[data-remove-recipe]")){
+    var recipe = currentOwnRecipe();
+    var box = document.getElementById("confirmBox");
+    var text = document.getElementById("confirmText");
+    if (text) text.textContent = recipe && recipe.name
+      ? "Remove \u201C" + recipe.name + "\u201D for good?"
+      : "Remove this recipe for good?";
+    if (box){
+      box.hidden = false;
+      try { box.scrollIntoView({ block:"nearest" }); } catch (e) {}
+    }
+    return;
+  }
+  if (ev.target.closest("[data-cancel-remove]")){
+    var confirmBox = document.getElementById("confirmBox");
+    if (confirmBox) confirmBox.hidden = true;
+    return;
+  }
+  if (ev.target.closest("[data-confirm-remove]")){
+    var page = PAGES[current];
+    if (page && page.kind === "own"){
+      addedRecipes = addedRecipes.filter(function(r){ return r.id !== page.id; });
+      saveAdded();
+    }
+    show(2, -1);
+    return;
+  }
+  var btn = ev.target.closest("[data-goto]");
+  if (!btn) return;
+  var target = parseInt(btn.getAttribute("data-goto"), 10);
+  show(target, target > current ? 1 : -1);
+});
+
+/* Save as she types; Contents is rebuilt from this data on every page turn,
+   so a new name or a rename shows up there right away. */
+pageEl.addEventListener("input", function(ev){
+  if (!ev.target.closest) return;
+  var fieldEl = ev.target.closest("[data-field]");
+  if (!fieldEl) return;
+  var recipe = currentOwnRecipe();
+  if (!recipe) return;
+  var field = fieldEl.getAttribute("data-field");
+  recipe[field] = fieldEl.value;
+  saveAdded();
+  var note = document.getElementById("saveNote");
+  if (note) note.textContent = "Saved \u2713";
+  if (field === "name"){
+    pageLabel.textContent = "Aurora's own recipe, " + (recipe.name || "Untitled slime recipe") +
+      "  \u00B7  Page " + (current + 1) + " of " + PAGES.length;
+  }
+  if (fieldEl.tagName === "TEXTAREA") autoGrow(fieldEl);
+});
+
+document.addEventListener("keydown", function(ev){
+  var t = ev.target;
+  if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
+  if (ev.key === "ArrowRight") show(current + 1, 1);
+  if (ev.key === "ArrowLeft") show(current - 1, -1);
+});
+
+var touchX = null, touchY = null;
+document.addEventListener("touchstart", function(ev){
+  if (ev.target.closest && ev.target.closest("input, textarea")) { touchX = null; return; }
+  if (ev.touches.length !== 1) { touchX = null; return; }
+  touchX = ev.touches[0].clientX;
+  touchY = ev.touches[0].clientY;
+}, { passive:true });
+document.addEventListener("touchend", function(ev){
+  if (touchX === null || !ev.changedTouches.length) return;
+  var dx = ev.changedTouches[0].clientX - touchX;
+  var dy = ev.changedTouches[0].clientY - touchY;
+  touchX = null;
+  if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.6){
+    show(current + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+  }
+}, { passive:true });
+
+show(current, 0);
+</script>
+</body>
+</html>
