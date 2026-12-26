@@ -1,7 +1,7 @@
 {
  "name": "Nick Whiskey",
  "short_name": "Nick Whiskey",
- "start_url": ".",
+ "start_url": "index.html",
  "scope": ".",
  "display": "standalone",
  "background_color": "#170d06",
@@ -19,5 +19,9 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
+ ],
+ "display_override": [
+  "standalone",
+  "minimal-ui"
  ]
 }

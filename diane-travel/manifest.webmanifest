@@ -1,7 +1,7 @@
 {
  "name": "Diane Travel",
  "short_name": "Diane Travel",
- "start_url": ".",
+ "start_url": "index.html",
  "scope": ".",
  "display": "standalone",
  "background_color": "#12303a",
@@ -19,5 +19,9 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
+ ],
+ "display_override": [
+  "standalone",
+  "minimal-ui"
  ]
 }

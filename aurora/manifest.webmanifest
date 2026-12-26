@@ -1,7 +1,7 @@
 {
  "name": "Aurora Slime",
  "short_name": "Aurora Slime",
- "start_url": ".",
+ "start_url": "index.html",
  "scope": ".",
  "display": "standalone",
  "background_color": "#7c3aed",
@@ -19,5 +19,9 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
+ ],
+ "display_override": [
+  "standalone",
+  "minimal-ui"
  ]
 }

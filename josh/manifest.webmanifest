@@ -1,1 +1,25 @@
-{"name": "Josh Underbrush Video Playbook", "short_name": "Josh Playbook", "start_url": ".", "display": "standalone", "background_color": "#141a10", "theme_color": "#1c2416", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{
+ "name": "Josh Underbrush Video Playbook",
+ "short_name": "Josh Playbook",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#141a10",
+ "theme_color": "#1c2416",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "scope": ".",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ]
+}

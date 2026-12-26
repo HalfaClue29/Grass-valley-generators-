@@ -1,7 +1,7 @@
 {
  "name": "G-Mo",
  "short_name": "G-Mo",
- "start_url": ".",
+ "start_url": "index.html",
  "scope": ".",
  "display": "standalone",
  "background_color": "#2b1d16",
@@ -19,5 +19,9 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
+ ],
+ "display_override": [
+  "standalone",
+  "minimal-ui"
  ]
 }

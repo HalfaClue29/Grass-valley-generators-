@@ -1,7 +1,7 @@
 {
  "name": "Addicus",
  "short_name": "Addicus",
- "start_url": ".",
+ "start_url": "index.html",
  "scope": ".",
  "display": "standalone",
  "background_color": "#101a4d",
@@ -19,5 +19,9 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
+ ],
+ "display_override": [
+  "standalone",
+  "minimal-ui"
  ]
 }
